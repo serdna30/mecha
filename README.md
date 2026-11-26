@@ -1,5 +1,7 @@
 # Mecha
 
+## 👉 [Abrir la app](https://serdna30.github.io/mecha/)
+
 Aplicación de gráficos de trading para web y móvil, con todas las funciones avanzadas gratis.
 
 - Datos en tiempo real de Binance (contado y perpetuos), Bybit, OKX, Coinbase y tokens de DEX (DexScreener y GeckoTerminal).
